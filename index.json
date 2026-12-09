@@ -1,0 +1,50 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "TT",
+  "name": "TT"
+ },
+ "at": "2026-12-09T21:02:27Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 17121,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 11981,
+   "bytes": 899745,
+   "south": 9.883,
+   "north": 10.6559
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 5140,
+   "bytes": 378130,
+   "south": 10.6558,
+   "north": 11.3559
+  }
+ ],
+ "bytes": 1277875,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 360,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 360,
+    "bytes": 25045,
+    "south": 10.0456,
+    "north": 11.3224
+   }
+  ],
+  "bytes": 25045
+ },
+ "repository": "civic-perks-osm-tt",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
