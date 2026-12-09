@@ -2,12 +2,12 @@
  "schema": "civic-perks.osm-places/country/2/index",
  "country": {
   "iso": "TT",
-  "name": "TT"
+  "name": "Trinidad and Tobago"
  },
  "at": "2026-12-09T21:02:27Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
- "attribution": "\u00a9 OpenStreetMap contributors",
+ "attribution": "© OpenStreetMap contributors",
  "count": 17121,
  "parts": [
   {
